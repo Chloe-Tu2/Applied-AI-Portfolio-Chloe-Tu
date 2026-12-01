@@ -144,6 +144,7 @@ All numbers come from prior phases:
 ```
 Phase-05-Final-Presentation-and-Completed-Project-Package/
 ├── README.md
+├── Capstone_Final_Report_EverGlow_ITAI_2277.pdf
 └── Pf_ChloeTu_ITAI_2277.pdf
 ```
 
